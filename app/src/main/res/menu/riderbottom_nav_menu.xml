@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_pickup"
+        android:icon="@drawable/ic_pickup"
+        android:title="Pickup"/>
+
+    <item
+        android:id="@+id/nav_statusUpdate"
+        android:icon="@drawable/ic_s_update"
+        android:title="StatusUpdate"/>
+
+
+
+</menu>

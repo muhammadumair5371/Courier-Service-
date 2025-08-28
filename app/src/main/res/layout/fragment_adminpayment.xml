@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F5F5">
+
+    <ImageView
+        android:id="@+id/iv_product_image"
+        android:layout_width="411dp"
+        android:layout_height="330dp"
+        android:src="@drawable/payment_image" />
+
+    <TextView
+        android:id="@+id/tv_select_product"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="Customers Payments"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:weightSum="3">
+
+        <!-- Overland Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_overland"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#FFC107"> <!-- Yellow -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Payment History"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:gravity="center" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- Economy Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_economy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#4CAF50"> <!-- Green -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Total Payment"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:gravity="center" />
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+    <!-- TextView for displaying the total payment -->
+    <TextView
+        android:id="@+id/tv_total_payment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Total Payment: 0.00"
+        android:textSize="18sp"
+        android:textColor="#000000"
+        android:gravity="center"
+        android:textStyle="bold" />
+
+</LinearLayout>

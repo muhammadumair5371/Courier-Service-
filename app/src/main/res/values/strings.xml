@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">QuickPak</string>
+    <string name="app_logo">App Logo</string>
+    <string name="password">Password</string>
+    <string name="sign_in">Sign In</string>
+    <string name="don_t_have_an_account_sign_up">Don\'t have an account? Sign up</string>
+    <string name="email">Email</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="full_name">Full Name</string>
+    <string name="Email">Email</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="bank_details">Bank Details</string>
+    <string name="account_number">Account Number</string>
+    <string name="ifsc_code">IFSC Code</string>
+    <string name="bank_name">Bank Name</string>
+    <string name="shipping_details">Shipping Details</string>
+    <string name="address">Address</string>
+    <string name="city">City</string>
+    <string name="postal_code">Postal Code</string>
+    <string name="Password">Password</string>
+    <string name="go_to_signup">Go to Sign Up</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="dont_have_account">Don\'t have an account? Sign Up</string>
+
+    <string name="dashboard_text">welcome_to_dashboard</string>
+    <string name="booking_text">This is Booking Fragment</string>
+    <string name="order_text">This is Order Fragment</string>
+    <string name="tracking_text">This is Tracking Fragment</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_booking">Booking</string>
+    <string name="nav_order">Order</string>
+    <string name="nav_tracking">Tracking</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="back">Back</string>
+
+
+</resources>

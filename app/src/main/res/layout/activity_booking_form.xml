@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    android:fillViewport="true">
+    <!-- TextView for Pickup Requests -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- TextView for Pickup Requests -->
+        <TextView
+            android:id="@+id/textViewPickupRequests"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="16dp"
+            android:text="Add Booking:"
+            android:textColor="@android:color/black"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Pickup Details Section -->
+        <TextView
+            android:id="@+id/tv_pickup_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pickup Details"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Order Details Fields -->
+        <EditText
+            android:id="@+id/et_pickup_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Name"
+            android:padding="12dp"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/et_pickup_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone No"
+            android:padding="12dp"
+            android:inputType="phone"/>
+
+        <EditText
+            android:id="@+id/et_pickup_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Address"
+            android:padding="12dp"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/et_pickup_city"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="City"
+            android:padding="12dp"
+            android:inputType="text"/>
+
+        <!-- Delivery Details Section -->
+        <TextView
+            android:id="@+id/tv_delivery_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delivery Details"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Delivery Details Fields -->
+        <EditText
+            android:id="@+id/et_delivery_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Name"
+            android:padding="12dp"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/et_delivery_phone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Phone No"
+            android:padding="12dp"
+            android:inputType="phone"/>
+
+        <EditText
+            android:id="@+id/et_delivery_address"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Address"
+            android:padding="12dp"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/et_delivery_city"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="City"
+            android:padding="12dp"
+            android:inputType="text"/>
+
+        <!-- Parcel Details Section -->
+        <TextView
+            android:id="@+id/tv_parcel_details"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Parcel Details"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Parcel Details Fields -->
+        <EditText
+            android:id="@+id/et_item_detail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Item Detail"
+            android:padding="12dp"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/et_weight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Weight"
+            android:padding="12dp"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/et_cod_amount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="COD Amount"
+            android:padding="12dp"
+            android:inputType="numberDecimal"/>
+
+        <EditText
+            android:id="@+id/et_order_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Order ID"
+            android:padding="12dp"
+            android:inputType="text"/>
+
+        <!-- Submit Button -->
+        <Button
+            android:id="@+id/btn_submit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Submit"
+            android:layout_marginTop="24dp"
+            android:padding="16dp"
+            android:backgroundTint="#6200EE"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

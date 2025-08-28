@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#CCCCCC</color>
+    <color name="primary_color">#FF8C00</color> <!-- Replace with your app's primary color -->
+    <color name="red">#FF0000</color>
+    <color name="l_yellow">#FFFACD</color>
+    <color name="b_yellow">#FFD700</color>
+    <color name="r_yellow">#FFA07A</color>
+    <color name="yellow">#FFCC00</color>
+</resources>

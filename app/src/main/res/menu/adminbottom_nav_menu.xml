@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_adminhome"
+        android:title="Home"/>
+
+    <item
+        android:id="@+id/nav_adminbooking"
+        android:icon="@drawable/ic_adminbooking"
+        android:title="Booking"/>
+
+    <item
+        android:id="@+id/nav_adminpayment"
+        android:icon="@drawable/ic_adminpayment"
+        android:title="Payment" />
+
+    <item
+        android:id="@+id/nav_admintracking"
+        android:icon="@drawable/ic_admintracking"
+        android:title="Tracking" />
+
+</menu>
